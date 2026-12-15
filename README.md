@@ -1,5 +1,7 @@
 # robotarm
 - a simulation of a 3 axis robot which I used to help make a robot arm IRL
+- <img width="322" height="430" alt="Screenshot 2026-12-14 at 7 40 47 PM" src="https://github.com/user-attachments/assets/71b8663a-fbe6-4f75-b942-d05c27cb7b4d" />
+
 - ## How It works
 - you can control the robot arm using diffrent keys
 -  up and down keys for the farthest servo from base
